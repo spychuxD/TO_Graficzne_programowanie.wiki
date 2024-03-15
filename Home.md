@@ -1,6 +1,7 @@
 # Graficzne programowanie
 
-Graficzne programowanie - opracowanie graficznego narzędzia (np. bazującego na języku UML) umożliwiającego graficzny zapis programu, na podstawie którego generowany jest następnie kod źródłowy. Spis technologii, które będą używane: JavaScript, React.js, goJS
+Graficzne programowanie - opracowanie graficznego narzędzia (np. bazującego na języku UML) umożliwiającego graficzny zapis programu, na podstawie którego generowany jest następnie kod źródłowy. 
+> Spis technologii, które będą używane: JavaScript, React.js, goJS
 
 ## Lista funkcjonalności
 
